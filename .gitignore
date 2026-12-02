@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# configuração local com senha do banco:
+src/PapelariaApp/appsettings.Local.json
