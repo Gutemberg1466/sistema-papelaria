@@ -42,7 +42,7 @@ S += [Paragraph("Sistema de Papelaria — Modelagem de Dados", H1),
                 "2. Modelo físico — tabelas, tipos, chaves primárias, estrangeiras e restrições (gerado a partir do banco real)<br/>"
                 "3. Dicionário de dados<br/>4. Decisões de modelagem", B),
       Paragraph("Integrantes", H2),
-      Paragraph("<i>(preencher com o nome de todos os integrantes do grupo)</i>", B),
+      Paragraph("Gutemberg Barbosa Ribeiro da Silva — RA 924108411", B),
       PageBreak(),
       Paragraph("1. MER — Modelo Entidade-Relacionamento", H1), img("mer.png", maxh=H-100),
       PageBreak(),

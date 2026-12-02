@@ -4,11 +4,9 @@ Sistema desktop de gerenciamento de papelaria (estoque, vendas, clientes, fornec
 
 ## Integrantes
 
-> Preencher com o nome completo de todos os integrantes do grupo (até 10).
-
 | Nome | RA |
 |------|----|
-|      |    |
+| Gutemberg Barbosa Ribeiro da Silva | 924108411 |
 
 ## Objetivo do sistema
 
