@@ -1,6 +1,6 @@
 # Sistema de Papelaria
 
-Sistema desktop de gerenciamento de papelaria (estoque, vendas, clientes, fornecedores e usuários), desenvolvido como **Atividade Final** da disciplina **Programação Visual** (Uni9, 2026/1).
+Sistema desktop de gerenciamento de papelaria (estoque, vendas, clientes, fornecedores e usuários).
 
 ## Integrantes
 
