@@ -114,4 +114,26 @@ Ou pela linha de comando: `dotnet run --project src/PapelariaApp`.
 
 ## Screenshots
 
-> Inserir aqui as capturas de tela do sistema em funcionamento (login, painel, produtos, estoque, nova venda e histórico) na pasta `docs/screenshots/` e referenciá-las neste README, por exemplo: `![Painel](docs/screenshots/painel.png)`.
+**Login** (autenticação com perfis de acesso)
+
+![Login](docs/screenshots/01_login.png)
+
+**Painel principal** (indicadores, produtos mais vendidos e estoque baixo)
+
+![Painel](docs/screenshots/02_painel.png)
+
+**Cadastro de produtos** (CRUD com busca, filtro por categoria e estoque mínimo)
+
+![Produtos](docs/screenshots/03_produtos.png)
+
+**Controle de estoque** (saldo, itens com estoque baixo em destaque, entrada/saída e histórico de movimentações)
+
+![Estoque](docs/screenshots/04_estoque.png)
+
+**Nova venda** (carrinho com cálculo automático e promoções aplicadas: -20% no Cartucho Preto e -10% no Mouse Pad)
+
+![Nova venda](docs/screenshots/05_nova_venda.png)
+
+**Histórico e relatório de vendas** (vendas por período, itens da venda, produtos mais vendidos, faturamento e ticket médio)
+
+![Histórico de vendas](docs/screenshots/06_historico_vendas.png)
