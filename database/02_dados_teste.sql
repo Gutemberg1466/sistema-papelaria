@@ -3,6 +3,7 @@
 -- Execute DEPOIS do 01_schema.sql
 -- Usuários de teste:  admin/admin123 | vendedor/vend123 | estoque/estq123
 -- =====================================================================
+SET NAMES utf8mb4;   -- garante UTF-8 mesmo se o cliente mysql usar outra codificação
 USE papelaria;
 
 INSERT INTO usuarios (nome, login, salt, senha_hash, perfil) VALUES

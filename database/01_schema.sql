@@ -4,10 +4,12 @@
 -- Execução: mysql -u root -p < 01_schema.sql
 -- =====================================================================
 
+SET NAMES utf8mb4;
 DROP DATABASE IF EXISTS papelaria;
 CREATE DATABASE papelaria
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;
+SET NAMES utf8mb4;   -- garante UTF-8 mesmo se o cliente mysql usar outra codificação
 USE papelaria;
 
 -- ---------------------------------------------------------------------
