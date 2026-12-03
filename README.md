@@ -130,7 +130,7 @@ Ou pela linha de comando: `dotnet run --project src/PapelariaApp`.
 
 ![Estoque](docs/screenshots/04_estoque.png)
 
-**Nova venda** (carrinho com cálculo automático e promoções aplicadas: -20% no Cartucho Preto e -10% no Mouse Pad)
+**Nova venda** (carrinho com cálculo automático e promoção vigente aplicada automaticamente: -10% no Mouse Pad)
 
 ![Nova venda](docs/screenshots/05_nova_venda.png)
 
