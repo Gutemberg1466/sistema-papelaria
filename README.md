@@ -67,16 +67,7 @@ O banco tem 14 tabelas e 4 relacionamentos muitos-para-muitos, cada um resolvido
 
 - Windows 10 ou 11
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) (ou o Visual Studio 2022 com a carga de trabalho de desktop .NET)
-- [MySQL Server 8](https://dev.mysql.com/downloads/mysql/), com a senha do usuário `root` anotada
-
-### Baixar o projeto
-
-```
-git clone https://github.com/Gutemberg1466/sistema-papelaria.git
-cd sistema-papelaria
-```
-
-Também dá para baixar o ZIP pelo botão verde **Code** do GitHub e extrair.
+- [MySQL Server 8](https://dev.mysql.com/downloads/mysql/)
 
 ## Como criar o banco
 
@@ -95,10 +86,6 @@ source C:/caminho/do/projeto/database/02_dados_teste.sql
 
 Para conferir, rode `USE papelaria; SHOW TABLES;`. Devem aparecer as 14 tabelas e mais 2 views.
 
-Atenção: o `01_schema.sql` apaga e recria o banco `papelaria`. Não rode se já tiver dados que quer guardar.
-
-Dica: no PowerShell não funciona o `<` para redirecionar o arquivo, por isso o `source` dentro do MySQL.
-
 ## Como executar
 
 1. Abra o arquivo `src/PapelariaApp/appsettings.json` e coloque a senha do seu MySQL no lugar de `SUA_SENHA_AQUI`:
@@ -109,7 +96,6 @@ Dica: no PowerShell não funciona o `<` para redirecionar o arquivo, por isso o 
    ```
    dotnet run --project src\PapelariaApp
    ```
-   Na primeira vez ele baixa o pacote do MySQL, então precisa de internet. Se preferir o Visual Studio, abra `src/PapelariaApp.sln` e aperte F5.
 
 ### Usuários para testar
 
@@ -118,14 +104,6 @@ Dica: no PowerShell não funciona o `<` para redirecionar o arquivo, por isso o 
 | `admin` | `admin123` | Administrador (acessa tudo) |
 | `vendedor` | `vend123` | Vendedor (clientes, vendas, histórico e consulta de estoque) |
 | `estoque` | `estq123` | Estoquista (produtos, categorias, fornecedores e estoque) |
-
-## Cuidados no código
-
-- Os comandos SQL usam parâmetros, nunca texto colado, para evitar injeção de SQL.
-- Os campos obrigatórios são validados e os erros aparecem como mensagem para o usuário.
-- A venda, a baixa de estoque e o histórico são gravados numa transação só. Se faltar estoque em qualquer item, nada é gravado.
-- As senhas ficam no banco como hash SHA-256 com um sal próprio de cada usuário.
-- Clientes, produtos, fornecedores e usuários são inativados em vez de apagados, para não perder o histórico de vendas.
 
 ## Telas do sistema
 
